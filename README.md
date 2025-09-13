@@ -43,14 +43,14 @@ A powerful, AI-enhanced text editor built with Swift and SwiftUI for macOS. Feat
 ## Installation
 
 ### Option 1: Download Pre-built App
-1. Download the latest release from the [Releases](../../releases) page
+1. Download the latest release from the [Releases](https://github.com/moionog/textmind/releases) page
 2. Unzip and drag `TextMind.app` to your Applications folder
 3. Right-click and select "Open" to bypass Gatekeeper (first time only)
 
 ### Option 2: Build from Source
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/textmind.git
+   git clone https://github.com/moionog/textmind.git
    cd textmind
    ```
 
@@ -155,7 +155,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 If you encounter issues or have questions:
-1. Check the [Issues](../../issues) page
+1. Check the [Issues](https://github.com/moionog/textmind/issues) page
 2. Create a new issue with detailed information
 3. Include your macOS version and any error messages
 
